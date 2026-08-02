@@ -14,7 +14,7 @@ export default function Counter({
   suffix = "",
 }: CounterProps) {
   const [value, setValue] = useState(0);
-  const animationRef = useRef<number>();
+  const animationRef = useRef<number | null>(null);
 
   useEffect(() => {
     const startTime = performance.now();
