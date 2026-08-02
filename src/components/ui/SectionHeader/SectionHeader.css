@@ -1,0 +1,25 @@
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  
+  .section-header__subtitle {
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+  }
+  
+  .section-header__title {
+    color: var(--color-text);
+    margin-top: 16px;
+  }
+  
+  .section-header__description {
+    max-width: 720px;
+    margin: 20px auto 0;
+  
+    color: var(--color-text-secondary);
+  
+    line-height: 1.8;
+  }
