@@ -85,14 +85,7 @@ export default function Navbar() {
             {isDark ? <Sun size={20} /> : <Moon size={20} />}
           </button>
 
-          <a
-            href={profileData.resume}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="navbar__button"
-          >
-            Resume
-          </a>
+          
 
           <button
             className="navbar__hamburger"
