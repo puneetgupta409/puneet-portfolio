@@ -3,7 +3,6 @@ import "./Hero.css";
 import { motion } from "framer-motion";
 
 import profile from "@/assets/images/profile.png";
-import resume from "@/assets/resume/Puneet_Gupta_Senior_Frontend_Engineer_Resume.pdf";
 import Container from "@/components/ui/Container/Container";
 import Button from "@/components/ui/Button/Button";
 import Card from "@/components/ui/Card/Card";
@@ -95,12 +94,12 @@ export default function Hero() {
 
                             <Button
                                 as="a"
-                                href={resume}
+                                href="/Puneet_Gupta_Senior_Frontend_Engineer_Resume.pdf"
                                 download="Puneet_Gupta_Senior_Frontend_Engineer_Resume.pdf"
                             >
                                 Download Resume
                             </Button>
-
+                            
                             <Button
                                 as="a"
                                 href="#contact"
